@@ -1,5 +1,5 @@
 # Description: Script reads EtsyListingsDownload.csv file, downloads all images of
-# listings and outputs them into folder for archival use.
+# listings and outputs them into folder called  "downloaded_images".
 import csv
 import urllib.request
 import urllib

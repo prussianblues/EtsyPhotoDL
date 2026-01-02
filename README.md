@@ -11,7 +11,6 @@ Note: This script downloads images from CURRENT listings. It also does NOT downl
 ### 1. Download your CSV from Etsy Shop Manager
 Go to Etsy Shop Manager --> Settings --> Options. Then go to the Download Data tab. Under "Currently for Sale Listings", click "Download CSV".
 
-
 ### 2. Open a terminal (Command Prompt on Windows, Terminal on macOS) 
 ### 3. Navigate to the project folder
 ### 4. Run:
